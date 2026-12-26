@@ -1,0 +1,10 @@
+{
+  "name": "Compte à rebours",
+  "version": "1.0.0",
+  "description": "Dans un bloc « rebours », une ligne par date : les jours qui restent.",
+  "blocks": [{ "language": "rebours", "run": "show" }],
+  "en": {
+    "name": "Countdown",
+    "description": "In a “rebours” block, one line for each date: the days that are left."
+  }
+}

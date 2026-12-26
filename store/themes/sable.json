@@ -1,0 +1,17 @@
+{
+  "sombre": false,
+  "fond": "#FBF6EC",
+  "panneau": "#F3EBDB",
+  "carte": "#FFFDF8",
+  "survol": "#EDE3CF",
+  "choisi": "#E3D6BC",
+  "trait": "#E2D6BF",
+  "trait_fort": "#BFAE8E",
+  "texte": "#3F382C",
+  "titre": "#1F1A11",
+  "discret": "#6A604E",
+  "accent": "#9A5B1E",
+  "lien": "#86490F",
+  "succes": "#336B34",
+  "erreur": "#A8322A"
+}

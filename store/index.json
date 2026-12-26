@@ -1,0 +1,326 @@
+{
+  "v": 1,
+  "items": [
+    {
+      "id": "sommaire",
+      "kind": "extension",
+      "name": {
+        "fr": "Sommaire",
+        "en": "Table of contents"
+      },
+      "description": {
+        "fr": "Écrit le sommaire de la note sous son titre, et le remet à jour.",
+        "en": "Writes the contents of the note under its title, and updates them."
+      },
+      "version": "1.0.0",
+      "author": "Mortis Cloud",
+      "rights": [
+        "note"
+      ],
+      "files": [
+        {
+          "name": "extension.json",
+          "url": "https://raw.githubusercontent.com/Nekuzaky/MortisCloud-releases/main/store/sommaire/extension.json",
+          "sha256": "14cffe7754550bb433fdf15043d60291336e1997270f7d2f920fb1eba97c3b03",
+          "size": 525
+        },
+        {
+          "name": "main.rhai",
+          "url": "https://raw.githubusercontent.com/Nekuzaky/MortisCloud-releases/main/store/sommaire/main.rhai",
+          "sha256": "718ce85442ac2e4410d2736997a694a9470b09c538300d40f284c7fe344fc9b3",
+          "size": 4175
+        }
+      ]
+    },
+    {
+      "id": "lignes",
+      "kind": "extension",
+      "name": {
+        "fr": "Lignes",
+        "en": "Lines"
+      },
+      "description": {
+        "fr": "Trie, numérote ou nettoie les lignes sélectionnées.",
+        "en": "Sorts, numbers or cleans the selected lines."
+      },
+      "version": "1.0.0",
+      "author": "Mortis Cloud",
+      "rights": [
+        "note"
+      ],
+      "files": [
+        {
+          "name": "extension.json",
+          "url": "https://raw.githubusercontent.com/Nekuzaky/MortisCloud-releases/main/store/lignes/extension.json",
+          "sha256": "dc458d8d20f55a535b50a6abb3622a8b3fe1800faa8754d77758f627f5cffc92",
+          "size": 652
+        },
+        {
+          "name": "main.rhai",
+          "url": "https://raw.githubusercontent.com/Nekuzaky/MortisCloud-releases/main/store/lignes/main.rhai",
+          "sha256": "22627937f2a39babf2d2aaa271f8d4966e98d4091cee869262e0082ee5f8c4c5",
+          "size": 2827
+        }
+      ]
+    },
+    {
+      "id": "lecture",
+      "kind": "extension",
+      "name": {
+        "fr": "Temps de lecture",
+        "en": "Reading time"
+      },
+      "description": {
+        "fr": "Compte les mots et dit combien de temps prend la note, à lire et à dire.",
+        "en": "Counts the words and says how long the note takes, to read and to say."
+      },
+      "version": "1.0.0",
+      "author": "Mortis Cloud",
+      "rights": [
+        "note"
+      ],
+      "files": [
+        {
+          "name": "extension.json",
+          "url": "https://raw.githubusercontent.com/Nekuzaky/MortisCloud-releases/main/store/lecture/extension.json",
+          "sha256": "baca535a5a667fdcdbdedcbb6d925b99e7d4337cb010daa1228e12897817931d",
+          "size": 445
+        },
+        {
+          "name": "main.rhai",
+          "url": "https://raw.githubusercontent.com/Nekuzaky/MortisCloud-releases/main/store/lecture/main.rhai",
+          "sha256": "92cf87326fbce156797bd8f44ae2c3ac589eb8e6c852108d5a3454b7b6ab8034",
+          "size": 1537
+        }
+      ]
+    },
+    {
+      "id": "rebours",
+      "kind": "extension",
+      "name": {
+        "fr": "Compte à rebours",
+        "en": "Countdown"
+      },
+      "description": {
+        "fr": "Dans un bloc « rebours », une ligne par date : les jours qui restent.",
+        "en": "In a “rebours” block, one line for each date: the days that are left."
+      },
+      "version": "1.0.0",
+      "author": "Mortis Cloud",
+      "rights": [],
+      "files": [
+        {
+          "name": "extension.json",
+          "url": "https://raw.githubusercontent.com/Nekuzaky/MortisCloud-releases/main/store/rebours/extension.json",
+          "sha256": "938d7dff1f9a9175827dcf61b1a80f2e0b6fa26ea3fbd4833dd1ad3f8bcd7cd6",
+          "size": 339
+        },
+        {
+          "name": "main.rhai",
+          "url": "https://raw.githubusercontent.com/Nekuzaky/MortisCloud-releases/main/store/rebours/main.rhai",
+          "sha256": "527c554a4e52d4ee2842d36df1ae5573fabae4da21bf1c33e29ec4ca1d911b3a",
+          "size": 2689
+        }
+      ]
+    },
+    {
+      "id": "emprunt",
+      "kind": "extension",
+      "name": {
+        "fr": "Emprunt",
+        "en": "Loan"
+      },
+      "description": {
+        "fr": "Dans un bloc « emprunt », le montant, le taux et la durée : la mensualité et ce que cela coûte.",
+        "en": "In an “emprunt” block, the amount, the rate and the time: the monthly payment and what it costs."
+      },
+      "version": "1.0.0",
+      "author": "Mortis Cloud",
+      "rights": [],
+      "files": [
+        {
+          "name": "extension.json",
+          "url": "https://raw.githubusercontent.com/Nekuzaky/MortisCloud-releases/main/store/emprunt/extension.json",
+          "sha256": "4ff4ee6d3a19e78664505511911e76e5a5eda73bfc7d4e1a220498bcb2952154",
+          "size": 380
+        },
+        {
+          "name": "main.rhai",
+          "url": "https://raw.githubusercontent.com/Nekuzaky/MortisCloud-releases/main/store/emprunt/main.rhai",
+          "sha256": "6adc35b83c064744d2b306e47ac9fd0f56bfa59dd82ed3326b2ff261ceb135dd",
+          "size": 3169
+        }
+      ]
+    },
+    {
+      "id": "etiquettes",
+      "kind": "extension",
+      "name": {
+        "fr": "Index des étiquettes",
+        "en": "Index of tags"
+      },
+      "description": {
+        "fr": "Écrit une note « Étiquettes » : chaque étiquette du coffre, et les notes qui la portent.",
+        "en": "Writes a “Tags” note: each tag of the vault, and the notes that have it."
+      },
+      "version": "1.0.0",
+      "author": "Mortis Cloud",
+      "rights": [
+        "read",
+        "write"
+      ],
+      "files": [
+        {
+          "name": "extension.json",
+          "url": "https://raw.githubusercontent.com/Nekuzaky/MortisCloud-releases/main/store/etiquettes/extension.json",
+          "sha256": "e01295a69e6d1a1c5502f7c948c310d303dfbda36c62d390e3e230432c1e950b",
+          "size": 476
+        },
+        {
+          "name": "main.rhai",
+          "url": "https://raw.githubusercontent.com/Nekuzaky/MortisCloud-releases/main/store/etiquettes/main.rhai",
+          "sha256": "923cc92c624fc9e89259b81075762f4d1485cc790584cba6801ae808771b8c17",
+          "size": 2900
+        }
+      ]
+    },
+    {
+      "id": "theme-aurore",
+      "kind": "theme",
+      "name": {
+        "fr": "Aurore",
+        "en": "Aurora"
+      },
+      "description": {
+        "fr": "Sombre, bleu de nuit et vert d'eau.",
+        "en": "Dark, night blue and sea green."
+      },
+      "version": "1.0.0",
+      "author": "Mortis Cloud",
+      "rights": [],
+      "files": [
+        {
+          "name": "aurore.json",
+          "url": "https://raw.githubusercontent.com/Nekuzaky/MortisCloud-releases/main/store/themes/aurore.json",
+          "sha256": "daff47d158085b27ba5411d53bf87b0a0169345ef34fd4bfa5d7b87cafb41f90",
+          "size": 341
+        }
+      ]
+    },
+    {
+      "id": "theme-braise",
+      "kind": "theme",
+      "name": {
+        "fr": "Braise",
+        "en": "Embers"
+      },
+      "description": {
+        "fr": "Sombre et chaud, brun et orange.",
+        "en": "Dark and warm, brown and orange."
+      },
+      "version": "1.0.0",
+      "author": "Mortis Cloud",
+      "rights": [],
+      "files": [
+        {
+          "name": "braise.json",
+          "url": "https://raw.githubusercontent.com/Nekuzaky/MortisCloud-releases/main/store/themes/braise.json",
+          "sha256": "62cca8b974fed8187a82bb60c61581c8efb412dde86b7151ca89ab1883131aa5",
+          "size": 341
+        }
+      ]
+    },
+    {
+      "id": "theme-lavande",
+      "kind": "theme",
+      "name": {
+        "fr": "Lavande",
+        "en": "Lavender"
+      },
+      "description": {
+        "fr": "Sombre et doux, violet.",
+        "en": "Dark and soft, purple."
+      },
+      "version": "1.0.0",
+      "author": "Mortis Cloud",
+      "rights": [],
+      "files": [
+        {
+          "name": "lavande.json",
+          "url": "https://raw.githubusercontent.com/Nekuzaky/MortisCloud-releases/main/store/themes/lavande.json",
+          "sha256": "aa3d28c1d628ccd431b4980feeef61a8986cf4c7b718a0f3ecc97e1ca876a3dd",
+          "size": 341
+        }
+      ]
+    },
+    {
+      "id": "theme-sable",
+      "kind": "theme",
+      "name": {
+        "fr": "Sable",
+        "en": "Sand"
+      },
+      "description": {
+        "fr": "Clair et chaud, comme un vieux papier.",
+        "en": "Light and warm, like old paper."
+      },
+      "version": "1.0.0",
+      "author": "Mortis Cloud",
+      "rights": [],
+      "files": [
+        {
+          "name": "sable.json",
+          "url": "https://raw.githubusercontent.com/Nekuzaky/MortisCloud-releases/main/store/themes/sable.json",
+          "sha256": "f9e34dfedd5ff93158040a1ad154fa8b72fb7a037b6b1a3c692e57957e92ad3e",
+          "size": 342
+        }
+      ]
+    },
+    {
+      "id": "theme-lagon",
+      "kind": "theme",
+      "name": {
+        "fr": "Lagon",
+        "en": "Lagoon"
+      },
+      "description": {
+        "fr": "Clair et frais, bleu-vert.",
+        "en": "Light and cool, blue green."
+      },
+      "version": "1.0.0",
+      "author": "Mortis Cloud",
+      "rights": [],
+      "files": [
+        {
+          "name": "lagon.json",
+          "url": "https://raw.githubusercontent.com/Nekuzaky/MortisCloud-releases/main/store/themes/lagon.json",
+          "sha256": "0f92db375b2043fcd2066db91d26bea1c1281087988471b78e0e4aa90c5c6977",
+          "size": 342
+        }
+      ]
+    },
+    {
+      "id": "theme-petale",
+      "kind": "theme",
+      "name": {
+        "fr": "Pétale",
+        "en": "Petal"
+      },
+      "description": {
+        "fr": "Clair et tendre, rose ancien.",
+        "en": "Light and gentle, old rose."
+      },
+      "version": "1.0.0",
+      "author": "Mortis Cloud",
+      "rights": [],
+      "files": [
+        {
+          "name": "petale.json",
+          "url": "https://raw.githubusercontent.com/Nekuzaky/MortisCloud-releases/main/store/themes/petale.json",
+          "sha256": "d248f5e1514c774afda3b60a816e3efef5a3012a70678a775f000df000d6e17c",
+          "size": 342
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Index des étiquettes",
+  "version": "1.0.0",
+  "description": "Écrit une note « Étiquettes » : chaque étiquette du coffre, et les notes qui la portent.",
+  "permissions": ["read", "write"],
+  "commands": [{ "name": "écrire l'index des étiquettes", "run": "index" }],
+  "en": {
+    "name": "Index of tags",
+    "description": "Writes a “Tags” note: each tag of the vault, and the notes that have it.",
+    "commands": ["write the index of tags"]
+  }
+}

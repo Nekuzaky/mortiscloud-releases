@@ -1,0 +1,10 @@
+{
+  "name": "Emprunt",
+  "version": "1.0.0",
+  "description": "Dans un bloc « emprunt », le montant, le taux et la durée : la mensualité et ce que cela coûte.",
+  "blocks": [{ "language": "emprunt", "run": "show" }],
+  "en": {
+    "name": "Loan",
+    "description": "In an “emprunt” block, the amount, the rate and the time: the monthly payment and what it costs."
+  }
+}

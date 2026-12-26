@@ -1,0 +1,12 @@
+{
+  "name": "Temps de lecture",
+  "version": "1.0.0",
+  "description": "Compte les mots et dit combien de temps prend la note, à lire et à dire.",
+  "permissions": ["note"],
+  "commands": [{ "name": "compter la note ou la sélection", "run": "count" }],
+  "en": {
+    "name": "Reading time",
+    "description": "Counts the words and says how long the note takes, to read and to say.",
+    "commands": ["count the note or the selection"]
+  }
+}

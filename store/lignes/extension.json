@@ -1,0 +1,18 @@
+{
+  "name": "Lignes",
+  "version": "1.0.0",
+  "description": "Trie, numérote ou nettoie les lignes sélectionnées.",
+  "permissions": ["note"],
+  "commands": [
+    { "name": "trier de A à Z", "run": "sort_up" },
+    { "name": "trier de Z à A", "run": "sort_down" },
+    { "name": "retirer les doublons", "run": "once" },
+    { "name": "numéroter", "run": "number" },
+    { "name": "en faire des tâches", "run": "tick" }
+  ],
+  "en": {
+    "name": "Lines",
+    "description": "Sorts, numbers or cleans the selected lines.",
+    "commands": ["sort from A to Z", "sort from Z to A", "remove duplicates", "number them", "turn them into tasks"]
+  }
+}

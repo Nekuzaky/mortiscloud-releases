@@ -1,0 +1,15 @@
+{
+  "name": "Sommaire",
+  "version": "1.0.0",
+  "description": "Écrit le sommaire de la note sous son titre, et le remet à jour.",
+  "permissions": ["note"],
+  "commands": [
+    { "name": "écrire ou mettre à jour le sommaire", "run": "write_it" },
+    { "name": "retirer le sommaire", "run": "take_away" }
+  ],
+  "en": {
+    "name": "Table of contents",
+    "description": "Writes the contents of the note under its title, and updates them.",
+    "commands": ["write or update the contents", "remove the contents"]
+  }
+}
